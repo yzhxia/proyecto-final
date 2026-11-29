@@ -29,7 +29,7 @@ function App() {
   const obtenerProductos = async () => {
     try {
       const respuesta = await fetch(
-        'http://localhost:3000/api/productos'
+        'https://proyecto-final-ecfz.onrender.com'
       );
       
       if (!respuesta.ok) {
@@ -74,7 +74,7 @@ function App() {
 
     try {
       const respuesta = await fetch(
-        'http://localhost:3000/api/login',
+        'https://proyecto-final-ecfz.onrender.com',
         {
           method: 'POST',
           headers: {
@@ -109,7 +109,7 @@ function App() {
 
     try {
       const respuesta = await fetch(
-        'http://localhost:3000/api/register',
+        'https://proyecto-final-ecfz.onrender.com/api/register',
         {
           method: 'POST',
           headers: {
@@ -144,7 +144,7 @@ function App() {
       const token = localStorage.getItem('token');
 
       const respuesta = await fetch(
-        'http://localhost:3000/api/productos',
+        'https://proyecto-final-ecfz.onrender.com/api/productos',
         {
           method: 'POST',
           headers: {
@@ -201,7 +201,7 @@ function App() {
       const token = localStorage.getItem('token');
 
       const respuesta = await fetch(
-        `http://localhost:3000/api/productos/${productoEditando}`,
+        `https://proyecto-final-ecfz.onrender.com/api/productos/${productoEditando}`,
         {
           method: 'PUT',
           headers: {
@@ -265,7 +265,7 @@ function App() {
       const token = localStorage.getItem('token');
 
       const respuesta = await fetch(
-        `http://localhost:3000/api/productos/${id}`,
+        `https://proyecto-final-ecfz.onrender.com/api/productos/${id}`,
         {
           method: 'DELETE',
           headers: {
@@ -299,7 +299,7 @@ function App() {
 
     try {
       const respuesta = await fetch(
-        `http://localhost:3000/api/externa/buscar?q=${encodeURIComponent(busquedaExterna)}`
+        `https://proyecto-final-ecfz.onrender.com/api/externa/buscar?q=${encodeURIComponent(busquedaExterna)}`
       );
 
       const datos = await respuesta.json();
