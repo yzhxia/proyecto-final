@@ -127,9 +127,3 @@ npm test
 ## API externa
 
 Se usa [DummyJSON](https://dummyjson.com/) para consultar información de productos externos. Los resultados se muestran en la aplicación sin almacenarse en la base de datos propia.
-
-## Autora
-
-Desarrollado como parte del proyecto final de la carrera de Ingeniería en Desarrollo de Software.
-
-**Repositorio:** https://github.com/yzhxia/proyecto-final
