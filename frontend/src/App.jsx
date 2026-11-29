@@ -29,7 +29,7 @@ function App() {
   const obtenerProductos = async () => {
     try {
       const respuesta = await fetch(
-        'https://proyecto-final-ecfz.onrender.com'
+        'https://proyecto-final-ecfz.onrender.com/api/productos'
       );
       
       if (!respuesta.ok) {
@@ -74,7 +74,7 @@ function App() {
 
     try {
       const respuesta = await fetch(
-        'https://proyecto-final-ecfz.onrender.com',
+        'https://proyecto-final-ecfz.onrender.com/api/login',
         {
           method: 'POST',
           headers: {
